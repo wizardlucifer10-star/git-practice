@@ -686,7 +686,7 @@ Level Text not null)
 
     addteacher = Button(rightframe,text="Add Teacher",command = adteacher,font=("Segoe UI", 15, "bold"),height=1,bg="#729EE0",width =13,cursor="hand2",relief="raised")
     addteacher.place(x = 15 ,y=10)
-teacher = Button(left_frame,text = "🧑‍🏫Teacher",font=("Segoe UI", 15, "bold"),width = 35,height = 3,cursor="hand2",relief="raised",command = teacher);teacher.place(y=390,x = 15,width = 250,height = 60)
+teacher = Button(left_frame,text = "Teacher Section",font=("Segoe UI", 15, "bold"),width = 35,height = 3,cursor="hand2",relief="raised",command = teacher);teacher.place(y=390,x = 15,width = 250,height = 60)
 attendance = Button(left_frame,text = "✅ Attendance",font=("Segoe UI", 15, "bold"),width = 35,height = 3,cursor="hand2",relief="raised");attendance.place(y=490,x = 15,width = 250,height = 60)
 root.mainloop()
 conection.close()

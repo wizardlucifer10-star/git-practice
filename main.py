@@ -679,7 +679,7 @@ Level Text not null)
             
                             messagebox.showinfo("Saved", f"Sir/Mam {Name} has been saved successfully", parent=new)
             except Exception as e:
-                        messagebox.showerror("Database Error", str(e), parent=new)
+                        messagebox.showerror("Sorry not available", str(e), parent=new)
         
         save =Button(new,text = "Save",font=("Segoe UI", 15, "bold"),width = 15,command = save)
         save.place(x = 10 , y = 300)

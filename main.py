@@ -690,5 +690,4 @@ teacher = Button(left_frame,text = "Teacher Section",font=("Segoe UI", 15, "bold
 attendance = Button(left_frame,text = "✅ Attendance",font=("Segoe UI", 15, "bold"),width = 35,height = 3,cursor="hand2",relief="raised");attendance.place(y=490,x = 15,width = 250,height = 60)
 root.mainloop()
 conection.close()
-name = 'samir'
-print(name)
+name = "Master branch"
